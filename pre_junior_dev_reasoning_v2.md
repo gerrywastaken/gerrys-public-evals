@@ -27,14 +27,23 @@ pressed once, each time. Assume a standard US keyboard.
 This process must be repeatable so that we can continue
 to toggle back and forth each with only one key press.
 
+## 2025-11-24
+
+- [Opus 4.5](https://claude.ai/share/db2619da-154f-4de2-8090-8e681c1245fc)
+
+  notes: sadly still fails with nonsense. Adds strange self constraints and then even when told they are invalid still proceeds to do things like adding two characters insead of one and in the wrong postion anyway.
+
 ## 2025-11-23
 
 ### passed
 
 - Gemini 3 Thinking
+
   notes: reliable and FAST. Super clear, worked out tricky alternatives that lead to me adding that final statement. Very impressive!
 
-- ChatGPT 5.1 Thinking (super clear, worked out multiple solutions)
+- ChatGPT 5.1 Thinking
+
+  notes: super clear, worked out multiple solutions
 
 ### failing (complete nonsense answers)
 
